@@ -1,0 +1,15 @@
+/build/
+.DS_Store
+*.zip
+.swiftpm/
+.build/
+*.app/
+*.dmg
+*.zip.sha256
+*.log
+.env
+.env.*
+*.p12
+*.p8
+*.key
+xcuserdata/
